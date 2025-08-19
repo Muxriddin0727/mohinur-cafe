@@ -6,7 +6,7 @@ const AboutSection = () => {
     >
       <div className="md:w-1/2 mb-8 md:mb-0">
         <img
-          src="/images/about-img.png"
+          src="/images/maincake.jpg"
           alt="About Us"
           className="w-full rounded"
         />

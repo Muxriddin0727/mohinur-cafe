@@ -1,5 +1,8 @@
+"use client";
+
 import { useState } from "react";
 import Link from "next/link";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const Header = () => {
   const [navActive, setNavActive] = useState(false);
@@ -10,135 +13,99 @@ const Header = () => {
   const closeSearch = () => setSearchActive(false);
 
   return (
-    <header className="fixed top-0 left-0 right-0 bg-white shadow-lg z-50">
+    <header
+      className="
+        fixed top-0 left-0 right-0 z-50
+        bg-white/80 backdrop-blur-md shadow-lg border-b border-gray-200
+        dark:bg-gray-900/80 dark:border-gray-800
+      "
+    >
       <div className="max-w-7xl mx-auto flex justify-between items-center py-4 px-6">
-        <Link href="/" className="text-3xl font-extrabold text-sunset">
-          Bite&Dine
-        </Link>
+      <Link
+  href="/"
+  className="text-4xl text-sunset"
+  style={{ fontFamily: "'Dancing Script', cursive", fontWeight: 700 }}
+>
+  MOHINUR
+</Link>
+
+        {/* desktop nav */}
         <nav className="hidden md:flex space-x-6">
-          <a
-            href="#home"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            Home
-          </a>
-          <a
-            href="#dishes"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            Dishes
-          </a>
-          <a
-            href="#about"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            About
-          </a>
-          <a
-            href="#menu"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            Menu
-          </a>
-          <a
-            href="#review"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            Review
-          </a>
-          <a
-            href="#order"
-            className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-          >
-            Order
-          </a>
+          {[
+            ["#home", "Bosh Sahifa"],
+            ["#dishes", "To'rtlar"],
+            ["#about", "Biz haqimizda"],
+            ["#menu", "Menu"],
+            ["#review", "Mijozlar fikri"],
+            ["#order", "Buyurtma"],
+          ].map(([href, label]) => (
+            <a
+              key={href}
+              href={href}
+              className="
+                text-lg font-medium px-3 py-2 rounded-lg transition
+                text-gray-700 hover:text-white hover:bg-jellyBeanBlue
+                dark:text-gray-300 dark:hover:text-white dark:hover:bg-jellyBeanBlue
+              "
+            >
+              {label}
+            </a>
+          ))}
         </nav>
-        <div className="flex items-center space-x-4">
-          <button
-            onClick={openSearch}
-            className="text-2xl text-sunset transition-colors duration-300 hover:text-jellyBeanBlue"
-          >
-            <i className="fas fa-search"></i>
-          </button>
-          <a
-            href="#"
-            className="text-2xl text-sunset transition-colors duration-300 hover:text-jellyBeanBlue"
-          >
-            <i className="fas fa-heart"></i>
-          </a>
-          <a
-            href="#"
-            className="text-2xl text-sunset transition-colors duration-300 hover:text-jellyBeanBlue"
-          >
-            <i className="fas fa-shopping-cart"></i>
-          </a>
+
+        {/* right controls */}
+        <div className="flex items-center gap-3">
+         
+
+  
+
+          {/* theme toggle */}
+          <ThemeToggle />
+
+          {/* mobile menu button */}
           <button
             onClick={toggleNav}
-            className="md:hidden text-2xl text-sunset transition-colors duration-300 hover:text-jellyBeanBlue"
+            aria-label="Toggle menu"
+            className="
+              md:hidden text-2xl transition-colors
+              text-sunset hover:text-jellyBeanBlue
+            "
           >
-            <i className="fas fa-bars"></i>
+            <i className="fas fa-bars" />
           </button>
         </div>
       </div>
+
+      {/* mobile nav */}
       {navActive && (
-        <div className="md:hidden bg-white shadow-lg">
-          <nav className="flex flex-col space-y-2 px-6 py-4">
-            <a
-              href="#home"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              Home
-            </a>
-            <a
-              href="#dishes"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              Dishes
-            </a>
-            <a
-              href="#about"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              About
-            </a>
-            <a
-              href="#menu"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              Menu
-            </a>
-            <a
-              href="#review"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              Review
-            </a>
-            <a
-              href="#order"
-              className="text-lg font-medium text-gray-600 hover:text-white hover:bg-jellyBeanBlue transition duration-300 px-3 py-2 rounded-lg"
-            >
-              Order
-            </a>
+        <div className="md:hidden border-t border-gray-200 dark:border-gray-800">
+          <nav className="flex flex-col space-y-2 px-6 py-4 bg-white dark:bg-gray-900">
+            {[
+              ["#home", "Home"],
+              ["#dishes", "To'rtlar"],
+              ["#about", "About"],
+              ["#menu", "Menu"],
+              ["#review", "Mijozlar fikri"],
+              ["#order", "Bururtma"],
+            ].map(([href, label]) => (
+              <a
+                key={href}
+                href={href}
+                onClick={() => setNavActive(false)}
+                className="
+                  text-lg font-medium px-3 py-2 rounded-lg transition
+                  text-gray-700 hover:text-white hover:bg-jellyBeanBlue
+                  dark:text-gray-300 dark:hover:text-white dark:hover:bg-jellyBeanBlue
+                "
+              >
+                {label}
+              </a>
+            ))}
           </nav>
         </div>
       )}
-
-      {searchActive && (
-        <div className="absolute top-20 right-6 bg-white shadow-xl p-3 rounded-lg flex items-center space-x-2 transition duration-300">
-          <input
-            type="text"
-            placeholder="Search..."
-            className="border border-gray-300 p-2 rounded focus:outline-none focus:ring-2 focus:ring-jellyBeanBlue"
-            autoFocus
-          />
-          <button
-            onClick={closeSearch}
-            className="text-xl text-gray-600 hover:text-sunset transition-colors duration-300"
-          >
-            &times;
-          </button>
-        </div>
-      )}
+      {/* search panel */}
+     
     </header>
   );
 };

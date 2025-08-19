@@ -3,16 +3,15 @@ import React from "react";
 const MenuSection = () => {
   return (
     <section id="menu" className="py-16 px-8">
-      <h3 className="text-center text-2xl text-jellyBeanBlue mb-4">Our Menu</h3>
       <h1 className="text-center text-3xl text-sunset uppercase mb-8">
-        Today's Delights
+        Mazar uchun
       </h1>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         {/* Menu Card 1 */}
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-1.png"
+              src="/images/mazar1.jpg"
               alt="Beef Kebab Platter"
               className="w-full h-56 object-cover"
             />
@@ -37,9 +36,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$15.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+              {/*<button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button>*/}
             </div>
           </div>
         </div>
@@ -47,7 +46,7 @@ const MenuSection = () => {
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-2.png"
+              src="/images/mazar2.jpg"
               alt="Fish & Chips"
               className="w-full h-56 object-cover"
             />
@@ -72,9 +71,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$14.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+             {/*} <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button> */}
             </div>
           </div>
         </div>
@@ -83,7 +82,8 @@ const MenuSection = () => {
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-3.png"
+              src="/images/mazar3.jpg
+              "
               alt="Beef Shawarma"
               className="w-full h-56 object-cover"
             />
@@ -108,9 +108,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$6.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+             {/*} <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button>*/}
             </div>
           </div>
         </div>
@@ -119,7 +119,7 @@ const MenuSection = () => {
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-4.png"
+              src="/images/mazar4.jpg"
               alt="Oreo Cheesecake"
               className="w-full h-56 object-cover"
             />
@@ -145,9 +145,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$7.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+              {/*<button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button> */}
             </div>
           </div>
         </div>
@@ -156,7 +156,7 @@ const MenuSection = () => {
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-5.png"
+              src="/images/mazar5.jpg"
               alt="The Tandoori Platter"
               className="w-full h-56 object-cover"
             />
@@ -181,9 +181,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$13.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+              {/*<button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button>*/}
             </div>
           </div>
         </div>
@@ -192,7 +192,7 @@ const MenuSection = () => {
         <div className="group relative bg-white rounded-xl overflow-hidden shadow-lg transition-transform transform hover:scale-105">
           <div className="relative">
             <img
-              src="/images/menu-6.png"
+              src="/images/mazar6.jpg"
               alt="Assorted Fruit Salad"
               className="w-full h-56 object-cover"
             />
@@ -218,9 +218,9 @@ const MenuSection = () => {
             </p>
             <div className="flex justify-between items-center">
               <span className="text-2xl font-bold text-sunset">$5.99</span>
-              <button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
+              {/*<button className="bg-sunset text-white px-4 py-2 rounded hover:bg-jellyBeanBlue transition">
                 Add to Cart
-              </button>
+              </button>*/}
             </div>
           </div>
         </div>
