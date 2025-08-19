@@ -1,6 +1,6 @@
-# Bite&Dine - Restaurant Website
+# Moxinur Cafe - Cafe Website
 
-Welcome to **Bite&Dine**, your go-to place for delicious food that satisfies your cravings, anytime, anywhere. This is a fully responsive restaurant website that allows users to browse the menu, read customer reviews, explore various dishes, and place orders online.
+Welcome to **Moxinur Cafe**, your go-to place for delicious food that satisfies your cravings, anytime, anywhere. This is a fully responsive restaurant website that allows users to browse the menu, read customer reviews, explore various dishes, and place orders online.
 
 ---
 
